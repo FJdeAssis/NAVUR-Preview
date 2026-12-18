@@ -1,4 +1,6 @@
-# JARVIS — Prévia pública
+# N.A.V.U.R. — Prévia pública
+
+**Neural Assistant for Versatile User Requests** — FJ Development
 
 Projeto experimental de assistente pessoal digital, com foco em organização, produtividade e privacidade.
 
